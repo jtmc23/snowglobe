@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Qwen4 35B-A3B UD-IQ4_XS · Snow Globe</title>
+<style>
+:root { --bg: #1d1c1b; --panel: #2a2927; --line: rgba(255, 255, 255, .1); --text: #f2f0e9; --muted: #a29f95; --accent: #d97757; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 15px/1.6 "Segoe UI", system-ui, -apple-system, sans-serif; }
+main { max-width: 1000px; margin: 0 auto; padding: 32px 20px 48px; }
+h1 { font-size: 24px; margin: 0 0 8px; }
+h2 { font-size: 19px; margin: 30px 0 12px; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; }
+a.card { display: block; background: var(--panel); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; color: inherit; text-decoration: none; }
+a.card:hover { border-color: var(--accent); }
+a.card img { display: block; width: 100%; aspect-ratio: 8 / 5; object-fit: cover; background: #111; border-bottom: 1px solid var(--line); }
+.body { padding: 14px 16px 16px; }
+.lvl { font-size: 20px; font-weight: 700; }
+.open { color: var(--accent); font-size: 13px; float: right; margin-top: 6px; }
+dl { display: grid; grid-template-columns: auto 1fr; gap: 2px 12px; margin: 10px 0 0; }
+dt { color: var(--muted); }
+dd { margin: 0; text-align: right; font-variant-numeric: tabular-nums; }
+</style>
+</head>
+<body>
+<main>
+  <h1>❄️ Qwen4 35B-A3B UD-IQ4_XS · Snow Globe</h1>
+
+  <h2>Prompt only</h2>
+  <div class="cards">
+    <a class="card" href="barebones/low/">
+      <img src="bilder/barebones-low.jpg" alt="low, prompt only" loading="lazy">
+      <div class="body">
+        <span class="lvl">low</span><span class="open">open →</span>
+        <dl>
+          <dt>Time</dt><dd>2:18 min</dd>
+          <dt>Tokens</dt><dd>12,151</dd>
+          <dt>Speed</dt><dd>90.1 t/s</dd>
+        </dl>
+      </div>
+    </a>
+    <a class="card" href="barebones/high/">
+      <img src="bilder/barebones-high.jpg" alt="high, prompt only" loading="lazy">
+      <div class="body">
+        <span class="lvl">high</span><span class="open">open →</span>
+        <dl>
+          <dt>Time</dt><dd>2:03 min</dd>
+          <dt>Tokens</dt><dd>10,752</dd>
+          <dt>Speed</dt><dd>89.7 t/s</dd>
+        </dl>
+      </div>
+    </a>
+    <a class="card" href="barebones/xhigh/">
+      <img src="bilder/barebones-xhigh.jpg" alt="xhigh, prompt only" loading="lazy">
+      <div class="body">
+        <span class="lvl">xhigh</span><span class="open">open →</span>
+        <dl>
+          <dt>Time</dt><dd>12:40 min</dd>
+          <dt>Tokens</dt><dd>55,397</dd>
+          <dt>Speed</dt><dd>77.7 t/s</dd>
+        </dl>
+      </div>
+    </a>
+  </div>
+
+  <h2>Claude one prompt plan</h2>
+  <div class="cards">
+    <a class="card" href="schmiede/low/">
+      <img src="bilder/schmiede-low.jpg" alt="low, Claude one prompt plan" loading="lazy">
+      <div class="body">
+        <span class="lvl">low</span><span class="open">open →</span>
+        <dl>
+          <dt>Time</dt><dd>3:23 min</dd>
+          <dt>Tokens</dt><dd>17,176</dd>
+          <dt>Speed</dt><dd>87.8 t/s</dd>
+        </dl>
+      </div>
+    </a>
+    <a class="card" href="schmiede/high/">
+      <img src="bilder/schmiede-high.jpg" alt="high, Claude one prompt plan" loading="lazy">
+      <div class="body">
+        <span class="lvl">high</span><span class="open">open →</span>
+        <dl>
+          <dt>Time</dt><dd>3:11 min</dd>
+          <dt>Tokens</dt><dd>15,970</dd>
+          <dt>Speed</dt><dd>89.3 t/s</dd>
+        </dl>
+      </div>
+    </a>
+    <a class="card" href="schmiede/xhigh/">
+      <img src="bilder/schmiede-xhigh.jpg" alt="xhigh, Claude one prompt plan" loading="lazy">
+      <div class="body">
+        <span class="lvl">xhigh</span><span class="open">open →</span>
+        <dl>
+          <dt>Time</dt><dd>5:39 min</dd>
+          <dt>Tokens</dt><dd>25,434</dd>
+          <dt>Speed</dt><dd>81.2 t/s</dd>
+        </dl>
+      </div>
+    </a>
+  </div>
+</main>
+</body>
+</html>
